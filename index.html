@@ -1,1 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mega Pro USA — Demo Investment Learning Platform</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+*{font-family:'Outfit',sans-serif}
+body{background:#050816;color:#e2e8f0;overflow-x:hidden}
+.aurora{position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse 90% 70% at 10% 0%,rgba(16,185,129,.35),transparent 60%),radial-gradient(ellipse 80% 60% at 90% 10%,rgba(99,102,241,.45),transparent 60%),radial-gradient(ellipse 70% 50% at 50% 100%,rgba(245,158,11,.20),transparent 60%),#050816}
+.glass{background:rgba(255,255,255,.06);backdrop-filter:blur(24px);border:1px solid rgba(255,255,255,.10)}
+.glass-strong{background:rgba(255,255,255,.10);backdrop-filter:blur(32px);border:1px solid rgba(255,255,255,.14)}
+.grad{background:linear-gradient(135deg,#10b981,#6366f1,#f59e0b)}
+.grad-text{background:linear-gradient(135deg,#10b981,#6366f1,#f59e0b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn-grad{background:linear-gradient(135deg,#10b981,#6366f1);box-shadow:0 10px 30px rgba(16,185,129,.35)}
+.btn-grad:hover{transform:translateY(-2px)}
+.float{animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.shine{position:relative;overflow:hidden}
+.shine:after{content:'';position:absolute;top:0;left:-100%;width:50%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.25),transparent);animation:shine 3s infinite}
+@keyframes shine{to{left:200%}}
+#chatBtn{position:fixed;bottom:20px;right:20px;z-index:100;width:62px;height:62px;border-radius:9999px;background:linear-gradient(135deg,#10b981,#6366f1);display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 10px 30px rgba(16,185,129,.5);cursor:pointer}
+#chatBox{position:fixed;bottom:95px;right:20px;z-index:100;width:340px;max-width:calc(100vw - 40px);display:none;border-radius:24px;overflow:hidden}
+#chatDot{position:absolute;top:-2px;right:-2px;width:16px;height:16px;background:#ef4444;border-radius:9999px;border:2px solid white;font-size:10px;display:flex;align-items:center;justify-content:center;color:white}
+</style>
+</head>
+<body>
+<div class="aurora"></div>
+<div class="bg-yellow-400 text-black text-center font-bold py-2.5 px-4 text-sm">⚠️ DEMO MODE — Mega Pro USA Demo — No Real Money. No Real Deposits. Educational Preview Only.</div>
 
+<nav class="sticky top-0 z-50 glass border-b border-white/10">
+<div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+<div class="flex items-center gap-3"><div class="w-11 h-11 rounded-2xl grad flex items-center justify-center font-extrabold text-white">MP</div><span class="font-extrabold text-xl">Mega Pro <span class="grad-text">USA</span> <span class="text-xs bg-white/10 px-2 py-1 rounded-full">DEMO</span></span></div>
+<div class="hidden md:flex gap-8 text-sm text-slate-300"><a href="#plans">Plans</a><a href="#how">How It Works</a><a href="#features">Features</a><a href="#faq">FAQ</a></div>
+<button onclick="alert('Demo Mode - Signup disabled')" class="btn-grad px-6 py-2.5 rounded-full font-bold text-sm">Get Started (Demo)</button>
+</div>
+</nav>
+
+<section class="max-w-7xl mx-auto px-6 py-14 md:py-20 grid md:grid-cols-2 gap-12 items-center">
+<div>
+<div class="inline-flex glass px-4 py-1.5 rounded-full text-xs text-emerald-300 gap-2"><span class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></span> USA Demo • 50,000+ Demo Users • Learn Investing</div>
+<h1 class="text-5xl md:text-6xl font-extrabold leading-[0.95] mt-6">Mega Pro USA<br><span class="grad-text">Grow & Learn</span><br>with confidence</h1>
+<p class="text-slate-300 mt-5 text-lg leading-relaxed">Welcome to Mega Pro USA Demo. This is a beautiful preview of how a modern investment dashboard works. Learn about plans, portfolios, and risk — without risking real money.</p>
+<div class="flex flex-wrap gap-3 mt-7">
+<a href="#plans" class="btn-grad px-7 py-3.5 rounded-full font-bold">Explore Plans Below ↓</a>
+<button onclick="openChat()" class="glass px-7 py-3.5 rounded-full font-bold">💬 Chat With Us</button>
+</div>
+<div class="flex gap-8 mt-8"><div><p class="text-2xl font-bold">$5B+</p><p class="text-xs text-slate-400">Demo Volume</p></div><div><p class="text-2xl font-bold">50K+</p><p class="text-xs text-slate-400">Demo Users</p></div><div><p class="text-2xl font-bold">4.9/5</p><p class="text-xs text-slate-400">Demo Rating</p></div></div>
+</div>
+<div class="float relative">
+<div class="glass-strong rounded-[2rem] p-7 relative z-10 shine">
+<div class="flex justify-between"><h3 class="font-bold">Demo Portfolio</h3><span class="glass px-3 py-1 rounded-full text-xs text-emerald-300">● Live Demo</span></div>
+<p class="text-4xl font-extrabold mt-5">$15,720.50</p><p class="text-emerald-400 text-sm">+2.4% Demo Sample</p>
+<div class="mt-6 space-y-3">
+<div class="glass rounded-2xl p-4 flex justify-between"><span>₿ <b>BTC</b> <span class="text-slate-400 text-xs">Bitcoin</span></span><b>$9,240.50</b></div>
+<div class="glass rounded-2xl p-4 flex justify-between"><span>♦ <b>ETH</b> <span class="text-slate-400 text-xs">Ethereum</span></span><b>$4,120.00</b></div>
+<div class="glass rounded-2xl p-4 flex justify-between"><span>$ <b>USDT</b> <span class="text-slate-400 text-xs">Tether</span></span><b>$2,360.00</b></div>
+</div>
+<button onclick="alert('Demo Mode - No deposit taken')" class="w-full btn-grad py-3.5 rounded-2xl font-bold mt-5">Try Demo Dashboard</button>
+<p class="text-center text-[11px] text-slate-400 mt-2">Sample data only — not real holdings</p>
+</div>
+</div>
+</section>
+
+<section id="plans" class="max-w-7xl mx-auto px-6 py-10">
+<h2 class="text-4xl font-extrabold text-center">All <span class="grad-text">Plans</span> In One Place</h2>
+<p class="text-center text-slate-400 mt-3">Mega Pro USA Demo plans for learning. No guaranteed returns. Investing always involves risk.</p>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
+<div class="glass rounded-[2rem] p-7"><span class="text-xs bg-emerald-500/20 text-emerald-300 px-3 py-1 rounded-full">BEGINNER</span><h3 class="font-bold text-xl mt-4">Starter</h3><p class="text-4xl font-extrabold mt-3">$100</p><p class="text-slate-400 text-sm">Perfect to learn the basics</p><ul class="mt-5 space-y-2 text-sm text-slate-300"><li>✅ Demo Dashboard Access</li><li>✅ Learn How Portfolios Work</li><li>✅ Demo Activity History</li><li>✅ Educational Guides</li><li>✅ 24/7 Demo Support</li></ul><button onclick="alert('Demo Mode - Starter selected')" class="w-full glass py-3 rounded-full font-bold mt-6">Choose Starter (Demo)</button></div>
+<div class="glass-strong rounded-[2rem] p-7 border border-emerald-400/40 relative scale-[1.02]"><span class="absolute -top-3 left-1/2 -translate-x-1/2 grad px-4 py-1 rounded-full text-xs font-bold">MOST POPULAR</span><span class="text-xs bg-blue-500/20 text-blue-300 px-3 py-1 rounded-full">GROWTH</span><h3 class="font-bold text-xl mt-4">Growth</h3><p class="text-4xl font-extrabold mt-3">$1,000</p><p class="text-slate-400 text-sm">For learners who want more</p><ul class="mt-5 space-y-2 text-sm text-slate-300"><li>✅ Everything in Starter</li><li>✅ Advanced Demo Charts</li><li>✅ Portfolio Diversification Lesson</li><li>✅ Risk Management Guide</li><li>✅ Priority Demo Support</li></ul><button onclick="alert('Demo Mode - Growth selected')" class="w-full btn-grad py-3 rounded-full font-bold mt-6">Choose Growth (Demo)</button></div>
+<div class="glass rounded-[2rem] p-7"><span class="text-xs bg-amber-500/20 text-amber-300 px-3 py-1 rounded-full">ADVANCED</span><h3 class="font-bold text-xl mt-4">Elite</h3><p class="text-4xl font-extrabold mt-3">$10,000</p><p class="text-slate-400 text-sm">For advanced learning</p><ul class="mt-5 space-y-2 text-sm text-slate-300"><li>✅ Everything in Growth</li><li>✅ Full Demo Analytics</li><li>✅ Market Research Lessons</li><li>✅ 1-on-1 Demo Mentoring</li><li>✅ VIP Demo Support</li></ul><button onclick="alert('Demo Mode - Elite selected')" class="w-full glass py-3 rounded-full font-bold mt-6">Choose Elite (Demo)</button></div>
+<div class="glass rounded-[2rem] p-7"><span class="text-xs bg-purple-500/20 text-purple-300 px-3 py-1 rounded-full">INSTITUTION</span><h3 class="font-bold text-xl mt-4">Pro / VIP</h3><p class="text-4xl font-extrabold mt-3">$50,000</p><p class="text-slate-400 text-sm">For teams & deep learning</p><ul class="mt-5 space-y-2 text-sm text-slate-300"><li>✅ Everything in Elite</li><li>✅ Team Demo Dashboard</li><li>✅ Custom Learning Path</li><li>✅ Dedicated Demo Manager</li><li>✅ Full Reports (Demo)</li></ul><button onclick="alert('Demo Mode - VIP selected')" class="w-full glass py-3 rounded-full font-bold mt-6">Choose VIP (Demo)</button></div>
+</div>
+</section>
+
+<section id="features" class="max-w-7xl mx-auto px-6 py-10">
+<div class="glass rounded-[2.5rem] p-8 md:p-12 grid md:grid-cols-3 gap-8 text-center">
+<div><div class="w-12 h-12 grad rounded-2xl mx-auto flex items-center justify-center text-xl">🔒</div><h4 class="font-bold mt-4">Safe Demo Design</h4><p class="text-slate-400 text-sm mt-2">No real money, no wallet, no passwords collected. Safe to share.</p></div>
+<div><div class="w-12 h-12 grad rounded-2xl mx-auto flex items-center justify-center text-xl">⚡</div><h4 class="font-bold mt-4">Instant Chat Bubble</h4><p class="text-slate-400 text-sm mt-2">Tap the bubble bottom-right to open the demo chat. Works on mobile too.</p></div>
+<div><div class="w-12 h-12 grad rounded-2xl mx-auto flex items-center justify-center text-xl">📈</div><h4 class="font-bold mt-4">Learn Risk First</h4><p class="text-slate-400 text-sm mt-2">Real investing can go up or down. Never invest money you cannot afford to lose.</p></div>
+</div>
+</section>
+
+<section id="how" class="max-w-7xl mx-auto px-6 py-10">
+<div class="glass rounded-[2.5rem] p-8 md:p-12 grid md:grid-cols-3 gap-8 text-center">
+<div><div class="w-12 h-12 grad rounded-2xl mx-auto flex items-center justify-center text-xl">1️⃣</div><h4 class="font-bold mt-4">Create Demo Account</h4><p class="text-slate-400 text-sm mt-2">Sign up in the demo to see how an account works. No real KYC in demo.</p></div>
+<div><div class="w-12 h-12 grad rounded-2xl mx-auto flex items-center justify-center text-xl">2️⃣</div><h4 class="font-bold mt-4">Explore A Plan</h4><p class="text-slate-400 text-sm mt-2">Click any plan above to preview its dashboard, features and lessons.</p></div>
+<div><div class="w-12 h-12 grad rounded-2xl mx-auto flex items-center justify-center text-xl">3️⃣</div><h4 class="font-bold mt-4">Chat & Learn</h4><p class="text-slate-400 text-sm mt-2">Use the chat bubble to ask demo questions. No real support agent in demo.</p></div>
+</div>
+</section>
+
+<section id="faq" class="max-w-7xl mx-auto px-6 py-10 grid md:grid-cols-2 gap-6">
+<div class="glass rounded-[2rem] p-8"><h3 class="text-2xl font-bold">🔒 Security & Trust (Demo)</h3><p class="text-slate-400 text-sm mt-3">This demo does not collect real money, passwords, or wallet keys. In a real platform, you would need licensed payments, KYC, 2FA, encryption, and legal disclosures.</p><ul class="mt-4 space-y-2 text-sm"><li>✅ Demo Mode — Safe to share link</li><li>✅ No wallet connection</li><li>✅ No real deposits or withdrawals</li></ul></div>
+<div class="glass rounded-[2rem] p-8"><h3 class="text-2xl font-bold">❓ FAQ</h3><p class="text-sm mt-3"><b>Is this real investing?</b><br><span class="text-slate-400">No. This is a demo design for learning.</span></p><p class="text-sm mt-3"><b>Can I deposit?</b><br><span class="text-slate-400">No. All buttons show Demo Mode.</span></p><p class="text-sm mt-3"><b>Are returns guaranteed?</b><br><span class="text-slate-400">Never. All investments carry risk.</span></p></div>
+</section>
+
+<footer class="max-w-7xl mx-auto px-6 py-10 text-center text-slate-500 text-sm border-t border-white/10">© 2026 Mega Pro USA — Demo Only. Educational preview. Not a licensed investment service. Investing involves risk.</footer>
+
+<div id="chatBtn" onclick="toggleChat()">💬<span id="chatDot">1</span></div>
+<div id="chatBox" class="glass-strong">
+<div class="grad p-4 flex justify-between items-center"><div><p class="font-bold text-white">Mega Pro USA Support</p><p class="text-xs text-white/80">● Online — Demo Reply</p></div><button onclick="toggleChat()" class="text-white text-xl">✕</button></div>
+<div class="p-4 bg-[#0b1020]">
+<div class="bg-white/10 p-3 rounded-2xl rounded-bl-sm text-sm">Hi! 👋 Welcome to Mega Pro USA Demo.<br>Ask me about Starter, Growth, Elite or VIP plans. This is a demo chat — no real money here.</div>
+<div id="chatMsgs" class="mt-3 space-y-2"></div>
+<div class="flex gap-2 mt-4"><input id="chatInput" class="flex-1 bg-white/10 rounded-full px-4 py-2.5 text-sm outline-none" placeholder="Type a message... (Demo)" onkeydown="if(event.key==='Enter')sendChat()"><button onclick="sendChat()" class="btn-grad px-4 py-2.5 rounded-full font-bold text-sm">Send</button></div>
+<p class="text-[11px] text-slate-500 text-center mt-2">Demo chat only — no real agent, no real deposits</p>
+</div>
+</div>
+
+<script>
+function toggleChat(){var b=document.getElementById('chatBox');b.style.display=(b.style.display==='block'?'none':'block');document.getElementById('chatDot').style.display='none';}
+function openChat(){document.getElementById('chatBox').style.display='block';}
+function sendChat(){var i=document.getElementById('chatInput');if(!i.value.trim())return;var m=document.getElementById('chatMsgs');m.innerHTML+='<div class="bg-emerald-500 p-3 rounded-2xl rounded-br-sm text-sm text-right ml-10">'+i.value+'</div>';var q=i.value.toLowerCase();i.value='';setTimeout(function(){var r='Thanks for asking! This is a Demo. All plans are for learning only — no real deposits. Which plan do you want to preview: Starter, Growth, Elite or VIP?';if(q.includes('starter'))r='Starter Demo: $100 example — you get demo dashboard + guides. No real money taken.';if(q.includes('growth'))r='Growth Demo: $1,000 example — most popular demo. You get charts + risk lessons.';if(q.includes('elite'))r='Elite Demo: $10,000 example — advanced analytics + mentoring demo.';if(q.includes('vip'))r='VIP Demo: $50,000 example — team dashboard + full reports demo.';if(q.includes('deposit')||q.includes('withdraw')||q.includes('pay'))r='Demo Mode: We do NOT take deposits or withdrawals here. This is for design preview only.';m.innerHTML+='<div class="bg-white/10 p-3 rounded-2xl rounded-bl-sm text-sm">'+r+'</div>';},600);}
+setTimeout(function(){document.getElementById('chatBox').style.display='block';},3000);
+</script>
+</body>
+</html>
