@@ -3,96 +3,67 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mega Pro - Earn Online | USA • Canada • </title>
+<title>Mega Pro - Earn Online | USA • Canada</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
 body{background:#F5F7FA;color:#0A1931;overflow-x:hidden}
 .hidden{display:none!important}
 a{color:#185ADB;text-decoration:none;cursor:pointer;font-weight:600}
 button{padding:14px 28px;border:none;border-radius:50px;background:#D80621;color:#fff;font-size:16px;font-weight:bold;cursor:pointer;box-shadow:0 6px 18px rgba(216,6,33,.35)}
-button:hover{background:#B22234}
 .btn-blue{background:#185ADB;box-shadow:0 6px 18px rgba(24,90,219,.35)}
-.btn-outline{background:#fff;border:2px solid #0A1931;color:#0A1931;box-shadow:none}
+.btn-outline{background:transparent;border:2px solid #fff;color:#fff;box-shadow:none}
 .section{padding:60px 20px;max-width:1100px;margin:auto;text-align:center}
-.section h2{font-size:34px;margin-bottom:10px;color:#0A1931}
+.section h2{font-size:34px;margin-bottom:10px}
 .section h2 span{color:#D80621}
 .section p.sub{color:#667085;margin-bottom:40px}
-
-/* NAV */
 .nav{position:sticky;top:0;z-index:99;display:flex;justify-content:space-between;align-items:center;padding:16px 20px;background:#0A1931;color:#fff}
 .logo{font-size:28px;font-weight:900;color:#fff}
 .logo span{color:#FF2E3E}
 .nav a{color:#fff}
-
-/* HERO */
-.hero{text-align:center;padding:70px 20px 55px;background:linear-gradient(180deg,#0A1931 0%,#12306E 70%,#185ADB 100%);color:#fff}
-.badge{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);color:#fff;padding:8px 16px;border-radius:50px;font-size:13px;margin-bottom:20px}
+.hero{text-align:center;padding:70px 20px 55px;background:linear-gradient(180deg,#0A1931,#12306E 70%,#185ADB);color:#fff}
+.flags{font-size:26px;letter-spacing:8px;margin-bottom:14px}
+.badge{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);padding:8px 16px;border-radius:50px;font-size:13px;margin-bottom:20px}
 .hero h1{font-size:44px;line-height:1.15;margin-bottom:18px}
 .hero h1 span{color:#FF2E3E}
 .hero p{color:#D6E2FF;font-size:18px;max-width:620px;margin:0 auto 30px;line-height:1.6}
 .hero-btns{display:flex;gap:15px;justify-content:center;flex-wrap:wrap}
-.hero .btn-outline{background:transparent;border:2px solid #fff;color:#fff}
 .trust{margin-top:25px;color:#B9CBF5;font-size:14px}
-.flags{font-size:22px;letter-spacing:6px;margin-bottom:14px}
-
-/* STATS */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;max-width:900px;margin:-28px auto 10px;padding:0 20px;position:relative;z-index:2}
 .stat{background:#fff;padding:22px 10px;border-radius:16px;text-align:center;box-shadow:0 10px 25px rgba(10,25,49,.10);border-top:4px solid #185ADB}
 .stat:nth-child(even){border-top-color:#D80621}
-.stat h2{color:#0A1931;font-size:26px}
+.stat h2{font-size:26px}
 .stat p{color:#667085;font-size:13px;margin-top:5px}
-
-/* CARDS */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;text-align:left}
-.card-box{background:#fff;padding:28px;border-radius:18px;box-shadow:0 8px 22px rgba(10,25,49,.07)}
+.card-box,.step,.plan,.testi{background:#fff;padding:28px;border-radius:18px;box-shadow:0 8px 22px rgba(10,25,49,.07)}
 .card-box .icon{font-size:36px;margin-bottom:15px}
-.card-box h3{margin-bottom:10px;color:#0A1931}
-.card-box p{color:#667085;line-height:1.6;font-size:15px}
-
-/* STEPS */
+.card-box p,.step p,.testi p{color:#667085;line-height:1.6;font-size:15px}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.step{background:#fff;padding:30px 20px;border-radius:18px;box-shadow:0 8px 22px rgba(10,25,49,.07)}
+.step{text-align:center}
 .step-num{width:50px;height:50px;line-height:50px;margin:0 auto 15px;border-radius:50%;background:#D80621;color:#fff;font-weight:bold;font-size:20px}
 .step:nth-child(2) .step-num{background:#185ADB}
-.step p{color:#667085;margin-top:8px;line-height:1.6}
-
-/* PLANS */
-.plan{background:#fff;padding:32px 25px;border-radius:20px;box-shadow:0 8px 22px rgba(10,25,49,.08);text-align:center}
+.plan{text-align:center}
 .plan.popular{border:3px solid #D80621;transform:scale(1.03)}
-.plan h3{color:#185ADB;letter-spacing:1px}
+.plan h3{color:#185ADB}
 .plan.popular h3{color:#D80621}
-.price{font-size:38px;font-weight:900;margin:15px 0;color:#0A1931}
+.price{font-size:38px;font-weight:900;margin:15px 0}
 .plan ul{list-style:none;color:#475467;line-height:2;margin:20px 0;text-align:left}
 .plan button{width:100%}
-
-/* TESTIMONIAL */
-.testi{background:#fff;padding:25px;border-radius:18px;box-shadow:0 8px 22px rgba(10,25,49,.07);text-align:left}
-.testi p{color:#475467;line-height:1.6;margin:12px 0}
 .stars{color:#FFB800}
-
-/* FAQ */
 .faq{text-align:left;max-width:750px;margin:auto}
 .faq-item{background:#fff;border-radius:14px;padding:18px 20px;margin-bottom:12px;cursor:pointer;box-shadow:0 6px 16px rgba(10,25,49,.06)}
 .faq-item p{display:none;color:#667085;margin-top:10px;line-height:1.6}
-
-/* CTA + FOOTER */
 .cta{background:linear-gradient(135deg,#B22234,#D80621);margin:20px;border-radius:24px;padding:50px 20px;text-align:center;color:#fff}
 .cta button{background:#fff;color:#D80621;margin-top:20px;box-shadow:none}
 footer{background:#0A1931;padding:40px 20px;text-align:center;color:#B9CBF5}
-footer .logo{margin-bottom:12px}
 footer a{color:#fff}
-
-/* AUTH */
 .container{max-width:420px;margin:40px auto;padding:20px}
-.auth-logo{text-align:center;font-size:38px;font-weight:900;color:#0A1931}
+.auth-logo{text-align:center;font-size:38px;font-weight:900}
 .auth-logo span{color:#D80621}
 .sub2{text-align:center;color:#667085;margin:8px 0 25px}
 .auth-card{background:#fff;padding:25px;border-radius:18px;box-shadow:0 12px 30px rgba(10,25,49,.12)}
-input{width:100%;padding:14px;margin:10px 0;border:1px solid #D0D5DD;border-radius:10px;background:#fff;color:#0A1931;font-size:16px}
+input{width:100%;padding:14px;margin:10px 0;border:1px solid #D0D5DD;border-radius:10px;font-size:16px}
 .auth-card button{width:100%;margin-top:10px;border-radius:10px}
 .link{text-align:center;margin-top:15px;color:#667085}
-
-/* DASHBOARD */
 .topbar{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;background:#0A1931;color:#fff}
 .balance-card{margin:20px;padding:28px;border-radius:22px;background:linear-gradient(135deg,#0A1931,#185ADB);color:#fff}
 .balance{font-size:44px;font-weight:900;margin:10px 0}
@@ -101,13 +72,12 @@ input{width:100%;padding:14px;margin:10px 0;border:1px solid #D0D5DD;border-radi
 .box h3{font-size:30px;margin:8px 0;color:#D80621}
 .box p{color:#667085;font-size:14px}
 .menu{padding:20px}
-.menu div{background:#fff;padding:17px;border-radius:13px;margin-bottom:10px;cursor:pointer;box-shadow:0 6px 16px rgba(10,25,49,.06);font-weight:600}
+.menu div{background:#fff;padding:17px;border-radius:13px;margin-bottom:10px;cursor:pointer;font-weight:600;box-shadow:0 6px 16px rgba(10,25,49,.06)}
 @media(max-width:600px){.hero h1{font-size:34px}.stats{grid-template-columns:1fr 1fr}.plan.popular{transform:none}}
 </style>
 </head>
 <body>
 
-<!-- HOMEPAGE -->
 <div id="homePage">
   <div class="nav">
     <div class="logo">MEGA<span>PRO</span></div>
@@ -115,10 +85,10 @@ input{width:100%;padding:14px;margin:10px 0;border:1px solid #D0D5DD;border-radi
   </div>
 
   <div class="hero">
-    <div class="flags">🇺🇸 🇨🇦 </div>
-    <div class="badge">Trusted in USA, Canada & • Daily Payouts</div>
+    <div class="flags">🇺🇸 🇨🇦</div>
+    <div class="badge">Trusted in USA & Canada • Daily Payouts in USD</div>
     <h1>Earn Money Online<br>with <span>Mega Pro</span></h1>
-    <p>Mega Pro is a simple and trusted platform where you earn real money by completing easy daily tasks, inviting friends, and growing your balance from your phone. No experience needed. Start free today.</p>
+    <p>Mega Pro is a simple and trusted platform for USA and Canada where you earn real money in dollars by completing easy daily tasks, inviting friends, and growing your balance from your phone.</p>
     <div class="hero-btns">
       <button onclick="showSignup()">Get Started Free →</button>
       <button class="btn-outline" onclick="showLogin()">Login to Dashboard</button>
@@ -129,20 +99,20 @@ input{width:100%;padding:14px;margin:10px 0;border:1px solid #D0D5DD;border-radi
   <div class="stats">
     <div class="stat"><h2>00+</h2><p>Active Users</p></div>
     <div class="stat"><h2>$00</h2><p>Total Paid Out</p></div>
-    <div class="stat"><h2>$00+</h2><p>Tasks Completed</p></div>
+    <div class="stat"><h2>00+</h2><p>Tasks Completed</p></div>
     <div class="stat"><h2>24/7</h2><p>Live Support</p></div>
   </div>
 
   <div class="section">
     <h2>Why Choose <span>Mega Pro?</span></h2>
-    <p class="sub">Everything you need to earn in one platform</p>
+    <p class="sub">Built for USA 🇺🇸 and Canada 🇨🇦</p>
     <div class="grid">
-      <div class="card-box"><div class="icon">💰</div><h3>Daily Earnings</h3><p>Complete simple tasks every day and earn money directly into your Mega Pro wallet.</p></div>
-      <div class="card-box"><div class="icon">👥</div><h3>Refer & Earn</h3><p>Invite friends and family with your referral link and earn a bonus for every person who joins.</p></div>
-      <div class="card-box"><div class="icon">🏧</div><h3>Fast Withdrawal</h3><p>Withdraw your earnings anytime to any Nigerian bank account. Fast processing, no stories.</p></div>
+      <div class="card-box"><div class="icon">💵</div><h3>Daily Earnings in USD</h3><p>Complete simple tasks every day and earn dollars directly into your Mega Pro wallet.</p></div>
+      <div class="card-box"><div class="icon">👥</div><h3>Refer & Earn</h3><p>Invite friends in USA and Canada and earn a bonus for every person who joins.</p></div>
+      <div class="card-box"><div class="icon">🏦</div><h3>Fast Withdrawal</h3><p>Withdraw your earnings to your bank account, PayPal, or Cash App. Fast and secure.</p></div>
       <div class="card-box"><div class="icon">🔒</div><h3>Safe & Secure</h3><p>Your account and earnings are protected with a secure login system.</p></div>
-      <div class="card-box"><div class="icon">📱</div><h3>Works on Phone</h3><p>You don't need a laptop. Mega Pro works perfectly on Android, iPhone, and computer.</p></div>
-      <div class="card-box"><div class="icon">💬</div><h3>24/7 Live Support</h3><p>Chat with us instantly through our live support widget. We reply fast.</p></div>
+      <div class="card-box"><div class="icon">📱</div><h3>Works on Phone</h3><p>No laptop needed. Works perfectly on Android, iPhone, and computer.</p></div>
+      <div class="card-box"><div class="icon">💬</div><h3>24/7 Live Support</h3><p>Chat with us instantly through live support. We reply fast.</p></div>
     </div>
   </div>
 
@@ -150,64 +120,63 @@ input{width:100%;padding:14px;margin:10px 0;border:1px solid #D0D5DD;border-radi
     <h2>How It <span>Works</span></h2>
     <p class="sub">Start earning in 3 simple steps</p>
     <div class="steps">
-      <div class="step"><div class="step-num">1</div><h3>Create Account</h3><p>Sign up free in less than 1 minute with your name, email, and phone number.</p></div>
-      <div class="step"><div class="step-num">2</div><h3>Do Tasks & Refer</h3><p>Login to your dashboard, do daily tasks, and share your referral link to earn more.</p></div>
-      <div class="step"><div class="step-num">3</div><h3>Withdraw Money</h3><p>Request withdrawal and receive money directly in your bank account.</p></div>
+      <div class="step"><div class="step-num">1</div><h3>Create Account</h3><p>Sign up free in less than 1 minute.</p></div>
+      <div class="step"><div class="step-num">2</div><h3>Do Tasks & Refer</h3><p>Complete daily tasks and share your referral link.</p></div>
+      <div class="step"><div class="step-num">3</div><h3>Withdraw Dollars</h3><p>Withdraw your $ earnings to your bank or PayPal.</p></div>
     </div>
   </div>
 
   <div class="section">
     <h2>Choose Your <span>Plan</span></h2>
-    <p class="sub">Upgrade to earn more</p>
+    <p class="sub">Prices in USD $</p>
     <div class="grid">
-      <div class="plan"><h3>FREE</h3><div class="price">₦0</div><ul><li>✓ Daily tasks</li><li>✓ Referral bonus</li><li>✓ Basic support</li></ul><button class="btn-blue" onclick="showSignup()">Start Free</button></div>
-      <div class="plan popular"><h3>PRO ⭐</h3><div class="price">₦00</div><ul><li>✓ All Free features</li><li>✓ Higher task pay</li><li>✓ Faster withdrawal</li><li>✓ Priority support</li></ul><button onclick="showSignup()">Go Pro</button></div>
-      <div class="plan"><h3>MEGA</h3><div class="price">₦00</div><ul><li>✓ All Pro features</li><li>✓ Maximum earnings</li><li>✓ VIP support</li></ul><button class="btn-blue" onclick="showSignup()">Go Mega</button></div>
+      <div class="plan"><h3>FREE</h3><div class="price">$0</div><ul><li>✓ Daily tasks</li><li>✓ Referral bonus</li><li>✓ Basic support</li></ul><button class="btn-blue" onclick="showSignup()">Start Free</button></div>
+      <div class="plan popular"><h3>PRO ⭐</h3><div class="price">$00</div><ul><li>✓ All Free features</li><li>✓ Higher task pay</li><li>✓ Faster withdrawal</li><li>✓ Priority support</li></ul><button onclick="showSignup()">Go Pro</button></div>
+      <div class="plan"><h3>MEGA</h3><div class="price">$00</div><ul><li>✓ All Pro features</li><li>✓ Maximum earnings</li><li>✓ VIP support</li></ul><button class="btn-blue" onclick="showSignup()">Go Mega</button></div>
     </div>
   </div>
 
   <div class="section">
     <h2>What Users <span>Say</span></h2>
-    <p class="sub">Real people, real earnings</p>
+    <p class="sub">Real people from USA & Canada</p>
     <div class="grid">
-      <div class="testi"><div class="stars">★★★★★</div><p>"I joined Mega Pro and got my first withdrawal in my first week. Very easy to use."</p><b>— Chidi, Lagos 🇳🇬</b></div>
-      <div class="testi"><div class="stars">★★★★★</div><p>"The referral bonus is the best part. I invited my friends and my balance keeps growing."</p><b>— Aisha, Abuja 🇳🇬</b></div>
-      <div class="testi"><div class="stars">★★★★★</div><p>"Support replies fast on live chat. I recommend Mega Pro to everyone."</p><b>— Emeka, Port Harcourt 🇳🇬</b></div>
+      <div class="testi"><div class="stars">★★★★★</div><p>"I got my first $ withdrawal in my first week. Very easy to use."</p><b>— James, New York 🇺🇸</b></div>
+      <div class="testi"><div class="stars">★★★★★</div><p>"The referral bonus is amazing. My balance keeps growing in dollars."</p><b>— Sarah, Toronto 🇨🇦</b></div>
+      <div class="testi"><div class="stars">★★★★★</div><p>"Support replies fast on live chat. I recommend Mega Pro."</p><b>— Michael, Texas 🇺🇸</b></div>
     </div>
   </div>
 
   <div class="section">
     <h2>Frequently Asked <span>Questions</span></h2>
-    <p class="sub">Tap a question to see answer</p>
+    <p class="sub">Tap a question</p>
     <div class="faq">
-      <div class="faq-item" onclick="toggleFaq(this)"><b>Is registration free?</b><p>Yes, creating an account on Mega Pro is 100% free.</p></div>
-      <div class="faq-item" onclick="toggleFaq(this)"><b>How do I withdraw?</b><p>Login to your dashboard, click Withdraw, enter your bank details and amount.</p></div>
-      <div class="faq-item" onclick="toggleFaq(this)"><b>How do I contact support?</b><p>Use the live chat widget on this page, we are online 24/7.</p></div>
+      <div class="faq-item" onclick="toggleFaq(this)"><b>Is registration free?</b><p>Yes, creating an account is 100% free.</p></div>
+      <div class="faq-item" onclick="toggleFaq(this)"><b>How do I withdraw?</b><p>Login, click Withdraw, enter your bank / PayPal details and $ amount.</p></div>
+      <div class="faq-item" onclick="toggleFaq(this)"><b>Which countries?</b><p>Mega Pro is for USA 🇺🇸 and Canada 🇨🇦 users.</p></div>
     </div>
   </div>
 
   <div class="cta">
-    <h2 style="font-size:32px">Ready to Start Earning?</h2>
-    <p style="margin-top:10px">Join Mega Pro today, registration is free and takes less than 1 minute.</p>
+    <h2 style="font-size:32px">Ready to Start Earning in $?</h2>
+    <p style="margin-top:10px">Join Mega Pro today, it's free.</p>
     <button onclick="showSignup()">Create Free Account</button>
   </div>
 
   <footer>
     <div class="logo">MEGA<span>PRO</span></div>
-    <p>🇺🇸 🇨🇦  Earn online daily with Mega Pro.</p>
+    <p>🇺🇸 🇨🇦 Earn online daily in USD with Mega Pro.</p>
     <p style="margin-top:15px"><a onclick="showHome()">Home</a> • <a onclick="showSignup()">Sign Up</a> • <a onclick="showLogin()">Login</a> • <a onclick="openChat()">Support</a></p>
-    <p style="margin-top:15px;font-size:13px">© 2026 Mega Pro. All rights reserved.</p>
+    <p style="margin-top:15px;font-size:13px">© 2026 Mega Pro. USA • Canada. All rights reserved.</p>
   </footer>
 </div>
 
-<!-- SIGN UP -->
 <div id="signupPage" class="container hidden">
   <div class="auth-logo">MEGA<span>PRO</span></div>
-  <p class="sub2">Create your free account</p>
+  <p class="sub2">🇺🇸 🇨🇦 Create your free account</p>
   <div class="auth-card">
     <input id="suName" type="text" placeholder="Full Name">
     <input id="suEmail" type="email" placeholder="Email Address">
-    <input id="suPhone" type="tel" placeholder="Phone Number">
+    <input id="suPhone" type="tel" placeholder="Phone Number (+1)">
     <input id="suPass" type="password" placeholder="Password">
     <button onclick="signup()">Sign Up</button>
     <p class="link">Already have account? <a onclick="showLogin()">Login</a></p>
@@ -215,7 +184,6 @@ input{width:100%;padding:14px;margin:10px 0;border:1px solid #D0D5DD;border-radi
   </div>
 </div>
 
-<!-- LOGIN -->
 <div id="loginPage" class="container hidden">
   <div class="auth-logo">MEGA<span>PRO</span></div>
   <p class="sub2">Welcome back</p>
@@ -228,26 +196,25 @@ input{width:100%;padding:14px;margin:10px 0;border:1px solid #D0D5DD;border-radi
   </div>
 </div>
 
-<!-- DASHBOARD -->
 <div id="dashboardPage" class="hidden">
   <div class="topbar">
     <div><small style="color:#B9CBF5">Welcome back,</small><h3 id="userName">User</h3></div>
     <button onclick="logout()" style="padding:10px 18px">Logout</button>
   </div>
   <div class="balance-card">
-    <p>Total Balance</p>
-    <div class="balance">₦<span id="balance">00</span>.00</div>
+    <p>Total Balance (USD)</p>
+    <div class="balance">$<span id="balance">00</span>.00</div>
     <p id="userEmail">user@email.com</p>
   </div>
   <div class="dgrid">
-    <div class="box"><p>Earnings</p><h3>00</h3><p>NGN</p></div>
+    <div class="box"><p>Earnings</p><h3>$00</h3><p>USD</p></div>
     <div class="box"><p>Points</p><h3>00</h3><p>PTS</p></div>
     <div class="box"><p>Referrals</p><h3>00</h3><p>Users</p></div>
     <div class="box"><p>Tasks Done</p><h3>00</h3><p>Total</p></div>
   </div>
   <div class="menu">
-    <div>💰 Deposit</div>
-    <div>🏧 Withdraw</div>
+    <div>💵 Deposit $</div>
+    <div>🏦 Withdraw $</div>
     <div>👥 Refer & Earn</div>
     <div>📋 My Tasks</div>
     <div onclick="openChat()">💬 Live Support Chat</div>
@@ -261,28 +228,13 @@ function showHome(){hideAll();homePage.classList.remove('hidden')}
 function showSignup(){hideAll();signupPage.classList.remove('hidden')}
 function showLogin(){hideAll();loginPage.classList.remove('hidden')}
 function toggleFaq(el){let p=el.querySelector('p');p.style.display=p.style.display==='block'?'none':'block'}
-function signup(){
-  let name=suName.value,email=suEmail.value,pass=suPass.value;
-  if(!name||!email||!pass){alert('Fill all fields');return}
-  localStorage.setItem('megaUser',JSON.stringify({name,email,pass,balance:0}));
-  alert('Account created successfully!');openDashboard();
-}
-function login(){
-  let user=JSON.parse(localStorage.getItem('megaUser'));
-  if(user && user.email===liEmail.value && user.pass===liPass.value){openDashboard()}
-  else{alert('Wrong email or password. Sign up first.')}
-}
-function openDashboard(){
-  let user=JSON.parse(localStorage.getItem('megaUser'));
-  hideAll();dashboardPage.classList.remove('hidden');
-  userName.innerText=user.name;userEmail.innerText=user.email;balance.innerText='00';
-  if(window.Tawk_API && Tawk_API.setAttributes){Tawk_API.setAttributes({name:user.name,email:user.email},function(e){})}
-}
+function signup(){let name=suName.value,email=suEmail.value,pass=suPass.value;if(!name||!email||!pass){alert('Fill all fields');return}localStorage.setItem('megaUser',JSON.stringify({name,email,pass}));alert('Account created!');openDashboard()}
+function login(){let u=JSON.parse(localStorage.getItem('megaUser'));if(u&&u.email===liEmail.value&&u.pass===liPass.value){openDashboard()}else{alert('Wrong email or password')}}
+function openDashboard(){let u=JSON.parse(localStorage.getItem('megaUser'));hideAll();dashboardPage.classList.remove('hidden');userName.innerText=u.name;userEmail.innerText=u.email;balance.innerText='00';if(window.Tawk_API&&Tawk_API.setAttributes){Tawk_API.setAttributes({name:u.name,email:u.email},function(e){})}}
 function logout(){showHome()}
 function openChat(){if(window.Tawk_API){Tawk_API.maximize()}}
 </script>
 
-<!--Start of Tawk.to Script-->
 <script type="text/javascript">
 var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
 Tawk_API.onLoad=function(){Tawk_API.maximize();};
@@ -295,7 +247,6 @@ s1.setAttribute('crossorigin','*');
 s0.parentNode.insertBefore(s1,s0);
 })();
 </script>
-<!--End of Tawk.to Script-->
 
 </body>
 </html>
